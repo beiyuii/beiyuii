@@ -2,11 +2,11 @@
 
 ## 动廊 · 动态UI预览
 
-**100+ 原生网页动效实时演示**：认清动效名字，一键复制给 Cursor / Claude 的提示词或原生 JS + CSS 代码。
+**137+ 原生网页动效实时演示 · 一句话接入 AI（MCP & Skill）**：认清动效名字，一键复制提示词或原生 JS + CSS 代码，支持 Cursor / Claude Code / Codex 等 12 款 AI 编程工具读取动效与 `DESIGN.md` 设计规范包。
 
 <a href="https://donglang.linter.top/"><img src="assets/donglang-opening.gif" alt="动廊开屏演示：100+ 原生网页动效实时预览，一键复制 AI 提示词与原生代码" width="100%" /></a>
 
-**[访问动廊（中文）↗](https://donglang.linter.top/)** · **[English Gallery ↗](https://donglang.linter.top/en/)** · [大厂美学展厅](https://donglang.linter.top/styles/) · [21 组动效对照](https://donglang.linter.top/compare/) · [AI 索引 llms.txt](https://donglang.linter.top/llms.txt)
+**[访问动廊（中文）↗](https://donglang.linter.top/)** · **[接入 AI（MCP & Skill）↗](https://donglang.linter.top/connect/)** · **[开源 Skill 仓库 ↗](https://github.com/beiyuii/donglang-skill)** · [English Gallery ↗](https://donglang.linter.top/en/) · [大厂美学展厅](https://donglang.linter.top/styles/) · [21 组动效对照](https://donglang.linter.top/compare/) · [AI 索引 llms.txt](https://donglang.linter.top/llms.txt)
 
 <sub>场景专题：[AI 对话界面](https://donglang.linter.top/topics/ai-agent-ui/) · [SaaS 落地页](https://donglang.linter.top/topics/saas-landing-page/) · [网站去 AI 味](https://donglang.linter.top/topics/anti-ai-slop/) · [数据看板](https://donglang.linter.top/topics/ai-analytics-dashboard/) · [滚动叙事](https://donglang.linter.top/topics/scroll-storytelling/) · [微交互](https://donglang.linter.top/topics/micro-interactions/)</sub>
 
@@ -56,7 +56,7 @@
 <details>
 <summary><strong>开源参与、技术栈与历史站归档（B.Museum）</strong></summary>
 
-- **开源参与**：[Personal API](https://github.com/beiyuii/personal-api-skill) 作者 · [awesome-hermes-agent PR #37](https://github.com/0xNyk/awesome-hermes-agent/pull/37) 已合并 · [HermesHub PR #51](https://github.com/amanning3390/hermeshub/pull/51)
+- **开源参与**：[Donglang UI Motion Skill](https://github.com/beiyuii/donglang-skill) 与 [Personal API](https://github.com/beiyuii/personal-api-skill) 作者 · [awesome-hermes-agent PR #37](https://github.com/0xNyk/awesome-hermes-agent/pull/37) 已合并 · [HermesHub PR #51](https://github.com/amanning3390/hermeshub/pull/51)
 - **应用开发**：TypeScript / React / Next.js / Astro / Vue / Python · Swift / SwiftUI · Java / Spring Boot
 - **AI 与数据**：Agent 工作流 / 上下文组织 / 评测与反馈 · PostgreSQL / 异步任务 / 幂等与事务
 - **B.Museum（即将停运）**：旧个人数字博物馆站点正在迁移至新博客 · [逛 B.Museum](https://b-museum.edgeone.dev/) · [查看仓库](https://github.com/beiyuii/BMuseum)
